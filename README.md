@@ -60,7 +60,7 @@ I’m **Connor O’Dea**, a **technical founder and software engineer** building
 | Project | Focus | Status |
 |:--|:--|:--|
 | [**AIVIDIO.com**](https://aividio.com) | AI SaaS for autonomous video production | 🚀 In Development |
-| [**AIWholesail.com**](https://aiwholesail.com) | Resale & liquidation intelligence | 🧠 Prototype |
+| [**AIWholesail.com**](https://aiwholesail.com) | Real Estate SaaS | Leveraging Zillow API Data + AI analysis |
 | [**AIRobohealer.com**](https://airobohealer.com) | AI healthcare triage & diagnostics | 🩺 Beta |
 | [**AISTATSTutor.com**](https://aistatstutor.com) | AI statistics tutor | 📘 Launching |
 | [**AICalcTutor.com**](https://aicalctutor.com) | AI calculus tutoring | 📚 Beta |
