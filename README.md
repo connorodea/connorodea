@@ -83,48 +83,40 @@ I’m **Connor O’Dea**, a **technical founder and software engineer** building
 
 ---
 
-## 🗓 Career Timeline (minimal SVG)
+## 🗓 Career Timeline
 <p align="center">
-  <svg viewBox="0 0 1100 220" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
-    <title id="t">Connor O’Dea — Career Timeline</title><desc id="d">Concise overview of key milestones.</desc>
-    <style>
-      :root { --fg:#e5e7eb; --muted:#9ca3af; --accent:#14B8A6; --line:#374151; --chip:#111827; }
-      @media (prefers-color-scheme: light){ :root{ --fg:#111827; --muted:#6b7280; --accent:#0EA5E9; --line:#e5e7eb; --chip:#F9FAFB; } }
-      .fg{fill:var(--fg);font-family:Inter,Segoe UI,Roboto,sans-serif;font-size:13px}
-      .muted{fill:var(--muted);font-size:11px}
-      .axis{stroke:var(--accent);stroke-width:5;stroke-linecap:round}
-      .dot{fill:var(--accent)}
-      .chip{fill:var(--chip);stroke:var(--line);stroke-width:1;rx:9;ry:9}
-      .h{font-weight:700}
-    </style>
-
+  <svg viewBox="0 0 1100 220" width="100%" xmlns="http://www.w3.org/2000/svg">
     <!-- Axis -->
-    <line x1="70" y1="70" x2="1030" y2="70" class="axis"/>
-    <g class="muted"><text x="70" y="55">2015</text><text x="290" y="55">2018</text><text x="510" y="55">2021</text><text x="730" y="55">2023</text><text x="950" y="55">2025</text></g>
+    <line x1="70" y1="70" x2="1030" y2="70" stroke="#14B8A6" stroke-width="5" stroke-linecap="round"/>
+    <text x="70" y="55" fill="#9ca3af" font-size="11">2015</text>
+    <text x="290" y="55" fill="#9ca3af" font-size="11">2018</text>
+    <text x="510" y="55" fill="#9ca3af" font-size="11">2021</text>
+    <text x="730" y="55" fill="#9ca3af" font-size="11">2023</text>
+    <text x="950" y="55" fill="#9ca3af" font-size="11">2025</text>
 
     <!-- CPO Media -->
-    <circle cx="170" cy="70" r="5" class="dot"/>
-    <rect x="120" y="92" width="200" height="52" class="chip"/>
-    <text x="130" y="110" class="fg h">CPO Media — Ops Director</text>
-    <text x="130" y="126" class="muted">$14.2M rev · 3.8× ROAS · 2015–22</text>
+    <circle cx="170" cy="70" r="5" fill="#14B8A6"/>
+    <rect x="120" y="92" width="200" height="52" rx="9" ry="9" fill="#111827" stroke="#374151" stroke-width="1"/>
+    <text x="130" y="110" fill="#e5e7eb" font-size="13" font-weight="700" font-family="Inter,Segoe UI,Roboto,sans-serif">CPO Media — Ops Director</text>
+    <text x="130" y="126" fill="#9ca3af" font-size="11">$14.2M rev · 3.8× ROAS · 2015–22</text>
 
-    <!-- Sleepover (Exit) -->
-    <circle cx="380" cy="70" r="5" class="dot"/>
-    <rect x="330" y="92" width="210" height="52" class="chip"/>
-    <text x="340" y="110" class="fg h">Sleepover — Co-founder (Exit)</text>
-    <text x="340" y="126" class="muted">$30K → $2.3M ARR · 2019–22</text>
+    <!-- Sleepover -->
+    <circle cx="380" cy="70" r="5" fill="#14B8A6"/>
+    <rect x="330" y="92" width="210" height="52" rx="9" ry="9" fill="#111827" stroke="#374151" stroke-width="1"/>
+    <text x="340" y="110" fill="#e5e7eb" font-size="13" font-weight="700" font-family="Inter,Segoe UI,Roboto,sans-serif">Sleepover — Co-founder (Exit)</text>
+    <text x="340" y="126" fill="#9ca3af" font-size="11">$30K → $2.3M ARR · 2019–22</text>
 
     <!-- Upscaled -->
-    <circle cx="600" cy="70" r="5" class="dot"/>
-    <rect x="550" y="92" width="210" height="52" class="chip"/>
-    <text x="560" y="110" class="fg h">Upscaled — Founder & CEO</text>
-    <text x="560" y="126" class="muted">Circular tech · 87% YoY · 2021–Now</text>
+    <circle cx="600" cy="70" r="5" fill="#14B8A6"/>
+    <rect x="550" y="92" width="210" height="52" rx="9" ry="9" fill="#111827" stroke="#374151" stroke-width="1"/>
+    <text x="560" y="110" fill="#e5e7eb" font-size="13" font-weight="700" font-family="Inter,Segoe UI,Roboto,sans-serif">Upscaled — Founder & CEO</text>
+    <text x="560" y="126" fill="#9ca3af" font-size="11">Circular tech · 87% YoY · 2021–Now</text>
 
     <!-- AI SaaS Cluster -->
-    <circle cx="820" cy="70" r="5" class="dot"/>
-    <rect x="770" y="92" width="250" height="52" class="chip"/>
-    <text x="780" y="110" class="fg h">AI SaaS & Education</text>
-    <text x="780" y="126" class="muted">AIVIDIO · Tutors · Diagrai · 2023–Now</text>
+    <circle cx="820" cy="70" r="5" fill="#14B8A6"/>
+    <rect x="770" y="92" width="250" height="52" rx="9" ry="9" fill="#111827" stroke="#374151" stroke-width="1"/>
+    <text x="780" y="110" fill="#e5e7eb" font-size="13" font-weight="700" font-family="Inter,Segoe UI,Roboto,sans-serif">AI SaaS & Education</text>
+    <text x="780" y="126" fill="#9ca3af" font-size="11">AIVIDIO · Tutors · Diagrai · 2023–Now</text>
   </svg>
 </p>
 
@@ -143,11 +135,18 @@ I’m **Connor O’Dea**, a **technical founder and software engineer** building
 ---
 
 ## 🤝 Let’s Connect
+# Please contact me for collaborations or consulting inquiries:
 - 🌐 **Website:** [connorodea.com](https://connorodea.com)  
 - 📧 **Email:** cpodea5@gmail.com  
 - 🤝 Open to **collaboration, networking, and strategic partnerships**
 
-Please contact me for AI/ML consulting, Software Consulting, Startup Consulting, Software Development, AI Implementation, and custom services. 
+## 💼 Consulting & Collaboration
+  I’m available for:
+  - AI/ML Consulting – model integration, automation design, and data-driven workflows
+  - Software Consulting – architecture, backend systems, and scalability strategy
+  - Startup Consulting – product development, GTM strategy, and technical co-founding
+  - Custom Software Development – Python, Node.js, TypeScript, Go, or Rust solutions
+  - AI Implementation – LLM pipelines, video AI, and workflow automation
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=connorodea&style=flat-square&label=Profile+Views" />
