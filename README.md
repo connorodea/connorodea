@@ -89,7 +89,7 @@ I’m available for:
 - **AI Implementation** – LLM pipelines, video intelligence, and workflow agents  
 
 📩 **Let’s connect:**  
-[connor@aividio.com](mailto:cpodea5@gmail.com) · [connorodea.com](https://connorodea.com)
+[cpodea5@gmail.com](mailto:cpodea5@gmail.com) · [connorodea.com](https://connorodea.com)
 
 ---
 
