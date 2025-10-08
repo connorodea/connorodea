@@ -81,7 +81,6 @@ I’m **Connor O’Dea**, a **technical founder and software engineer** building
 ---
 
 ## 🧩 Portfolio Ecosystem
-```mermaid
 graph TD
   A[ConnorODea.com<br>Founder / HQ] --> B[AIVIDIO<br>AI Video SaaS]
   A --> C[AIWholesail<br>Resale Analytics]
