@@ -101,13 +101,13 @@ I’m **Connor O’Dea**, a **technical founder and software engineer** building
 - 📧 **Email:** cpodea5@gmail.com  
 - 🤝 Open to **collaboration, networking, and strategic partnerships**
 
-## 💼 Consulting & Collaboration
-  I’m available for:
-  - AI/ML Consulting – model integration, automation design, and data-driven workflows
-  - Software Consulting – architecture, backend systems, and scalability strategy
-  - Startup Consulting – product development, GTM strategy, and technical co-founding
-  - Custom Software Development – Python, Node.js, TypeScript, Go, or Rust solutions
-  - AI Implementation – LLM pipelines, video AI, and workflow automation
+### 💼 Consulting & Collaboration
+I’m available for:
+- **AI/ML Consulting** – model integration, automation architecture  
+- **Software Consulting** – backend systems, data pipelines, DevOps  
+- **Startup Strategy** – product development, GTM, and execution  
+- **Custom Software Development** – Python · Node.js · Go · Rust  
+- **AI Implementation** – LLM agents, media AI, and workflow automation  
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=connorodea&style=flat-square&label=Profile+Views" />
