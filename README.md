@@ -51,7 +51,7 @@ I’m **Connor O’Dea**, a **technical founder and software engineer** building
 | Project | Focus | Status |
 |:--|:--|:--|
 | [**AIVIDIO.com**](https://aividio.com) | AI SaaS for autonomous video production | 🚀 In Development |
-| [**AIWholesail.com**](https://aiwholesail.com) | Resale & liquidation intelligence | 🧠 Prototype |
+| [**AIWholesail.com**](https://aiwholesail.com) | Real Estate SaaS | Leveraging Zillow API data + AI analysis |
 | [**AIRobohealer.com**](https://airobohealer.com) | AI healthcare triage & diagnostics | 🩺 Beta |
 | [**AISTATSTutor.com**](https://aistatstutor.com) | AI statistics tutor | 📘 Launching |
 | [**AICalcTutor.com**](https://aicalctutor.com) | AI calculus tutoring | 📚 Beta |
@@ -80,18 +80,6 @@ I’m **Connor O’Dea**, a **technical founder and software engineer** building
 
 ---
 
-## 🧩 Portfolio Ecosystem
-graph TD
-  A[ConnorODea.com<br>Founder / HQ] --> B[AIVIDIO<br>AI Video SaaS]
-  A --> C[AIWholesail<br>Resale Analytics]
-  A --> D[AIRobohealer<br>Healthcare AI]
-  A --> E[AITutors<br>Calc + Stats]
-  A --> F[Diagrai<br>Visualization]
-  A --> G[Upscaled<br>Circular Tech]
-  A --> H[LifeInsuranceUnited<br>InsurTech]
-
----
-
 ## 💼 Consulting & Collaboration
 I’m available for:
 - **AI/ML Consulting** – model integration, automation design, and data-driven workflows  
@@ -101,7 +89,7 @@ I’m available for:
 - **AI Implementation** – LLM pipelines, video intelligence, and workflow agents  
 
 📩 **Let’s connect:**  
-[connor@aividio.com](mailto:connor@aividio.com) · [connorodea.com](https://connorodea.com) · [LinkedIn](https://linkedin.com/in/connorodea)
+[connor@aividio.com](mailto:cpodea5@gmail.com) · [connorodea.com](https://connorodea.com)
 
 ---
 
