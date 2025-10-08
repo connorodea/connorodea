@@ -4,98 +4,151 @@
 [![](https://img.shields.io/badge/AI%20Video%20SaaS-aividio.com-14B8A6?style=for-the-badge&logo=vercel&logoColor=white)](https://aividio.com)
 [![](https://img.shields.io/badge/AI%20Wholesaling-aiwholesail.com-0EA5E9?style=for-the-badge&logo=fastapi&logoColor=white)](https://aiwholesail.com)
 [![](https://img.shields.io/badge/AI%20Healthcare-airobohealer.com-10B981?style=for-the-badge&logo=heartbeat&logoColor=white)](https://airobohealer.com)
-[![](https://img.shields.io/badge/AI%20Analytics-diagrai.com-0F172A?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://diagrai.com)
+[![](https://img.shields.io/badge/AI%20Visualization-diagrai.com-0F172A?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://diagrai.com)
 [![](https://img.shields.io/badge/AI%20Tutoring-aistatstutor.com-1E40AF?style=for-the-badge&logo=python&logoColor=white)](https://aistatstutor.com)
-[![](https://img.shields.io/badge/AI%20Math%20Tutor-aicalctutor.com-2563EB?style=for-the-badge&logo=google-scholar&logoColor=white)](https://aicalctutor.com)
+[![](https://img.shields.io/badge/AI%20Math-aicalctutor.com-2563EB?style=for-the-badge&logo=google-scholar&logoColor=white)](https://aicalctutor.com)
+[![](https://img.shields.io/badge/Portfolio-connorodea.com-000000?style=for-the-badge&logo=google-chrome)](https://connorodea.com)
 
 <h3 align="center">Entrepreneur · Software Engineer · MBA Candidate</h3>
-<h4 align="center">Founder of 8+ Ventures · Startup Exit at 24 · AI · SaaS · Automation · Education</h4>
+<h4 align="center">Founder of 10+ Ventures · Startup Exit at 24 · AI · SaaS · Automation · Strategy</h4>
+
+---
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2400&pause=700&center=true&vCenter=true&width=850&lines=Connor+O'Dea;AI+Founder+%26+Software+Engineer;Building+Scalable+AI+SaaS+Across+Media,+Analytics,+%26+Education;Technical+Depth+%7C+Strategic+Breadth+%7C+MBA+Insight" alt="Typing SVG" />
+  </a>
+</p>
 
 ---
 
 ## 🚀 About Me
-I’m **Connor O’Dea**, a technical founder, builder, and strategist at the intersection of **AI, automation, and scalable SaaS**.  
-- 💼 Sold my **first startup at 24**, scaling Sleepover, Inc. from $30K → $2.3M ARR.  
-- 🧠 **Founder of 8+ AI ventures** across education, media, analytics, and healthcare.  
-- ⚙️ Technical expertise in **Python, Node.js, Go, TypeScript, Rust, and AI/ML stacks**.  
-- 🎓 **MBA in progress**, combining engineering depth with strategic, market-driven execution.  
-- 🧩 Building AI systems that merge intelligence, automation, and design.
+I’m **Connor O’Dea**, a **technical founder and software engineer** building intelligent automation that merges AI, video, analytics, and education.
+
+- **Sold first startup at 24** — scaled Sleepover, Inc. from $30K → **$2.3M ARR**
+- **Founder of 10+ ventures** (AI, SaaS, healthcare, education)
+- **CEO of Upscaled** — circular-economy tech (e-waste ↓, 87% YoY growth)
+- Building **AIVIDIO.com** — end-to-end AI video (script → visuals → voice → edit → publish)
+- **MBA in progress** — strategy, execution, leadership
+- Security-minded: ethical hacking, DevOps, AI systems engineering
 
 ---
 
-## 🌐 My Active Ventures
+## 🧩 Technical Stack
 
-| Domain | Focus | Description | Status |
-|:--|:--|:--|:--|
-| [**AIVIDIO.com**](https://aividio.com) | **AI Video SaaS** | End-to-end AI video creation platform: script → visuals → voiceover → publish | 🚀 In Development |
-| [**AIWholesail.com**](https://aiwholesail.com) | **AI Resale Intelligence** | B2B liquidation & pricing analytics for refurbished electronics | 🧠 Prototype |
-| [**AIRobohealer.com**](https://airobohealer.com) | **AI Healthcare** | AI-powered medical & dental triage (91% accuracy) | 🩺 Beta |
-| [**UpscaledInc.com**](https://upscaledinc.com) | **Circular Economy** | E-waste reduction & sustainable electronics resale | ♻️ Live |
-| [**AISTATSTutor.com**](https://aistatstutor.com) | **AI Tutoring** | Personalized statistics tutor powered by LLMs | 📘 Launching |
-| [**AICalcTutor.com**](https://aicalctutor.com) | **AI Education** | AI calculus tutor providing step-by-step solutions | 📚 Beta |
-| [**Diagrai.com**](https://diagrai.com) | **AI Visualization** | Multi-renderer AI diagram generator (Mermaid · D3 · Plotly) | 🧩 Live |
-| [**ReceptAI.pro**](https://receptai.pro) | **AI Productivity** | AI assistant generating structured workflows, templates, and documentation | ⚙️ Building |
-| [**AIRchitect.dev**](https://airchitect.dev) | **AI Architecture Tools** | Developer tools for building modular AI systems | 🧱 Dev Phase |
-| [**LifeInsuranceUnited.org**](https://lifeinsuranceunited.org) | **InsurTech / LeadGen** | AI-driven life-insurance matching and quote automation | 💼 Operational |
-| [**ConnorODea.com**](https://connorodea.com) | **Personal HQ** | Portfolio hub for all ventures, writing, and media | 🧭 Primary Site |
+#### 💻 Languages & Frameworks
+<p>
+  <img src="https://img.shields.io/badge/Python-14354C?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-121011?logo=gnu-bash&logoColor=white" />
+</p>
+
+#### ⚙️ Core Specialties
+- **AI/LLM Engineering** — OpenAI, Anthropic, LangChain, autonomous agents  
+- **Backends** — FastAPI, Express.js, PostgreSQL, Redis, GraphQL  
+- **Video AI** — FFmpeg, Whisper, Deepgram, MoviePy, Leonardo AI  
+- **Infra** — Docker, Vercel, Hetzner, GitHub Actions, CI/CD  
+- **Security** — Pen testing, hardening, automation security
 
 ---
 
-## 🗓 Career Timeline
+## 🧠 Active AI Ventures
+| Project | Focus | Status |
+|:--|:--|:--|
+| [**AIVIDIO.com**](https://aividio.com) | AI SaaS for autonomous video production | 🚀 In Development |
+| [**AIWholesail.com**](https://aiwholesail.com) | Resale & liquidation intelligence | 🧠 Prototype |
+| [**AIRobohealer.com**](https://airobohealer.com) | AI healthcare triage & diagnostics | 🩺 Beta |
+| [**AISTATSTutor.com**](https://aistatstutor.com) | AI statistics tutor | 📘 Launching |
+| [**AICalcTutor.com**](https://aicalctutor.com) | AI calculus tutoring | 📚 Beta |
+| [**Diagrai.com**](https://diagrai.com) | AI diagrams & data viz | 🧩 Live |
+| [**ReceptAI.pro**](https://receptai.pro) | Workflow & prompt automation | ⚙️ Building |
+| [**AIRchitect.dev**](https://airchitect.dev) | AI architecture dev tools | 🧱 Dev Phase |
+| [**LifeInsuranceUnited.org**](https://lifeinsuranceunited.org) | InsurTech lead gen | 💼 Operational |
+| [**UpscaledInc.com**](https://upscaledinc.com) | Circular economy platform | ♻️ Live |
+| [**ConnorODea.com**](https://connorodea.com) | Portfolio hub | 🧭 Live |
+
+---
+
+## 🏆 Entrepreneurial Highlights
+- Founded **10+ AI ventures** across SaaS, healthcare, education, automation  
+- **6,667% ROI** on first startup exit  
+- **Upscaled**: scaled sustainable tech resale across 5,000+ SKUs  
+- **Robohealer AI**: ~**91%** diagnostic accuracy (pilot set)  
+- Film/TV tech: *Transformers 5*, *NFL Draft*, *Red Dawn*, **14+** productions  
+- Directed **$14.2M** in campaigns, **3.8× ROAS** at CPO Media
+
+---
+
+## 🗓 Career Timeline (minimal SVG)
 <p align="center">
-  <svg viewBox="0 0 1200 440" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <svg viewBox="0 0 1100 220" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+    <title id="t">Connor O’Dea — Career Timeline</title><desc id="d">Concise overview of key milestones.</desc>
     <style>
-      :root { --fg:#e5e7eb; --muted:#9ca3af; --accent:#14B8A6; --chip:#111827; --line:#374151; }
-      @media (prefers-color-scheme: light) {
-        :root { --fg:#111827; --muted:#6b7280; --accent:#0EA5E9; --chip:#F9FAFB; --line:#e5e7eb; }
-      }
-      .fg{fill:var(--fg);font-family:Inter,Segoe UI,Roboto,sans-serif}
-      .muted{fill:var(--muted);font-size:12px}
-      .chip{fill:var(--chip);stroke:var(--line);stroke-width:1;rx:10;ry:10}
-      .accent{stroke:var(--accent);stroke-width:6;stroke-linecap:round}
+      :root { --fg:#e5e7eb; --muted:#9ca3af; --accent:#14B8A6; --line:#374151; --chip:#111827; }
+      @media (prefers-color-scheme: light){ :root{ --fg:#111827; --muted:#6b7280; --accent:#0EA5E9; --line:#e5e7eb; --chip:#F9FAFB; } }
+      .fg{fill:var(--fg);font-family:Inter,Segoe UI,Roboto,sans-serif;font-size:13px}
+      .muted{fill:var(--muted);font-size:11px}
+      .axis{stroke:var(--accent);stroke-width:5;stroke-linecap:round}
       .dot{fill:var(--accent)}
-      .h4{font-size:14px;font-weight:700}
-      .p{font-size:13px}
+      .chip{fill:var(--chip);stroke:var(--line);stroke-width:1;rx:9;ry:9}
+      .h{font-weight:700}
     </style>
-    <line x1="80" y1="110" x2="1120" y2="110" class="accent"/>
-    <g class="muted"><text x="80" y="95">2015</text><text x="260" y="95">2017</text><text x="440" y="95">2019</text><text x="620" y="95">2021</text><text x="800" y="95">2023</text><text x="1000" y="95">2025</text></g>
-    <circle cx="160" cy="110" r="6" class="dot"/><rect x="120" y="135" width="220" height="78" class="chip"/><text x="130" y="155" class="fg h4">CPO Media — Director</text><text x="130" y="175" class="fg p">$14.2M rev · 3.8× ROAS</text><text x="130" y="192" class="muted">2015–2022</text>
-    <circle cx="300" cy="110" r="6" class="dot"/><rect x="260" y="215" width="240" height="74" class="chip"/><text x="270" y="235" class="fg h4">Film/TV — Tech Production</text><text x="270" y="255" class="fg p">Transformers 5 · NFL Draft</text><text x="270" y="272" class="muted">2017–2021</text>
-    <circle cx="480" cy="110" r="6" class="dot"/><rect x="440" y="135" width="260" height="78" class="chip"/><text x="450" y="155" class="fg h4">Sleepover, Inc. — Co-founder</text><text x="450" y="175" class="fg p">$30K → $2.3M ARR · Exit at 24</text><text x="450" y="192" class="muted">2019–2022</text>
-    <circle cx="660" cy="110" r="6" class="dot"/><rect x="620" y="215" width="265" height="74" class="chip"/><text x="630" y="235" class="fg h4">Upscaled — Founder & CEO</text><text x="630" y="255" class="fg p">Circular tech · 87% YoY</text><text x="630" y="272" class="muted">2021–Present</text>
-    <circle cx="820" cy="110" r="6" class="dot"/><rect x="780" y="135" width="230" height="74" class="chip"/><text x="790" y="155" class="fg h4">AI SaaS & Education</text><text x="790" y="175" class="fg p">AIVIDIO · AICalcTutor · AIStatsTutor</text><text x="790" y="192" class="muted">2023–Present</text>
-    <circle cx="950" cy="110" r="6" class="dot"/><rect x="910" y="215" width="260" height="92" class="chip"/><text x="920" y="235" class="fg h4">AI Ecosystem Expansion</text><text x="920" y="255" class="fg p">AIWholesail · AIRobohealer · Diagrai</text><text x="920" y="272" class="muted">2024–2025</text>
+
+    <!-- Axis -->
+    <line x1="70" y1="70" x2="1030" y2="70" class="axis"/>
+    <g class="muted"><text x="70" y="55">2015</text><text x="290" y="55">2018</text><text x="510" y="55">2021</text><text x="730" y="55">2023</text><text x="950" y="55">2025</text></g>
+
+    <!-- CPO Media -->
+    <circle cx="170" cy="70" r="5" class="dot"/>
+    <rect x="120" y="92" width="200" height="52" class="chip"/>
+    <text x="130" y="110" class="fg h">CPO Media — Ops Director</text>
+    <text x="130" y="126" class="muted">$14.2M rev · 3.8× ROAS · 2015–22</text>
+
+    <!-- Sleepover (Exit) -->
+    <circle cx="380" cy="70" r="5" class="dot"/>
+    <rect x="330" y="92" width="210" height="52" class="chip"/>
+    <text x="340" y="110" class="fg h">Sleepover — Co-founder (Exit)</text>
+    <text x="340" y="126" class="muted">$30K → $2.3M ARR · 2019–22</text>
+
+    <!-- Upscaled -->
+    <circle cx="600" cy="70" r="5" class="dot"/>
+    <rect x="550" y="92" width="210" height="52" class="chip"/>
+    <text x="560" y="110" class="fg h">Upscaled — Founder & CEO</text>
+    <text x="560" y="126" class="muted">Circular tech · 87% YoY · 2021–Now</text>
+
+    <!-- AI SaaS Cluster -->
+    <circle cx="820" cy="70" r="5" class="dot"/>
+    <rect x="770" y="92" width="250" height="52" class="chip"/>
+    <text x="780" y="110" class="fg h">AI SaaS & Education</text>
+    <text x="780" y="126" class="muted">AIVIDIO · Tutors · Diagrai · 2023–Now</text>
   </svg>
 </p>
 
 ---
 
-## 🧭 AI Venture Ecosystem (Mermaid Diagram)
-```mermaid
-graph TD
-    A[ConnorODea.com<br>Founder / HQ] --> B[AIVIDIO.com<br>AI Video SaaS]
-    A --> C[AIWholesail.com<br>Resale Analytics]
-    A --> D[AIRobohealer.com<br>Healthcare AI]
-    A --> E[AICalcTutor.com<br>AI Math Tutor]
-    A --> F[AIStatsTutor.com<br>Statistics Tutor]
-    A --> G[Diagrai.com<br>AI Visualization]
-    A --> H[ReceptAI.pro<br>Productivity AI]
-    A --> I[AIRchitect.dev<br>AI Dev Tools]
-    A --> J[UpscaledInc.com<br>Circular Tech]
-    A --> K[LifeInsuranceUnited.org<br>InsurTech]
-    B --> G
-    D --> H
-    E --> F
-🧠 Technical Expertise
-Core: Python · Node.js · Go · TypeScript · Rust · Bash
-AI/ML: OpenAI · Anthropic · LangChain · Deepgram · Whisper · TensorFlow
-Infra: FastAPI · Next.js · PostgreSQL · Redis · Docker · CI/CD · Cloud Architecture
-Security: Pen Testing · Ethical Hacking · Network Auditing · System Hardening
-📊 GitHub Stats
-<p align="center"> <img height="160" src="https://github-readme-stats.vercel.app/api?username=connorodea&show_icons=true&theme=gotham&include_all_commits=true&count_private=true" /> <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=connorodea&layout=compact&theme=gotham&hide=Jupyter%20Notebook" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=connorodea&theme=monokai-metallian&hide_border=true" /> </p>
-🤝 Let’s Connect
-Website: ConnorODea.com
-LinkedIn: linkedin.com/in/connorodea
-Email: connor@aividio.com
-GitHub: @connorodea
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=connorodea&style=flat-square&label=Profile+Views" /> </p> ```
+## 📊 GitHub Stats
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=connorodea&show_icons=true&theme=gotham&include_all_commits=true&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=connorodea&layout=compact&theme=gotham&hide=Jupyter%20Notebook" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=connorodea&theme=monokai-metallian&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Let’s Connect
+- 🌐 **Website:** [connorodea.com](https://connorodea.com)  
+- 📧 **Email:** cpodea5@gmail.com  
+- 🤝 Open to **collaboration, networking, and strategic partnerships**
+
+Please contact me for AI/ML consulting, Software Consulting, Startup Consulting, Software Development, AI Implementation, and custom services. 
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=connorodea&style=flat-square&label=Profile+Views" />
+</p>
