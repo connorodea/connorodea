@@ -50,6 +50,7 @@ I’m **Connor O’Dea**, a **technical founder and software engineer** building
 ### 🧠 Active AI Ventures
 | Project | Focus | Status |
 |:--|:--|:--|
+| [**nexserp.com**](https://nexserp.com/) | AI programmatic SEO & Automated Blogging | in Beta Testing
 | [**AIVIDIO.com**](https://aividio.com) | AI SaaS for autonomous video production | 🚀 In Development |
 | [**AIWholesail.com**](https://aiwholesail.com) | Real Estate SaaS | Leveraging Zillow API data + AI analysis |
 | [**AIRobohealer.com**](https://airobohealer.com) | AI healthcare triage & diagnostics | 🩺 Beta |
