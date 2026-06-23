@@ -10,7 +10,7 @@
 [![](https://img.shields.io/badge/Portfolio-connorodea.com-000000?style=for-the-badge&logo=google-chrome)](https://connorodea.com)
 [![](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/connorodea/)
 
-<h3 align="center">Entrepreneur · Software Engineer · MBA Candidate</h3>
+<h3 align="center">Entrepreneur · Software Engineer · MSc Data Science University of Michigan </h3>
 <h4 align="center">Founder of 10+ Ventures · Startup Exit at 24 · AI · SaaS · Automation · Strategy</h4>
 
 ---
